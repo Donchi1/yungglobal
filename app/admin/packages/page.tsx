@@ -211,7 +211,7 @@ function Packages() {
                 autoHeight
                 loading={packageLoading}
                 getRowId={(row) => row.id}
-                classes={{ columnHeaderTitle: "!text-primary-color" }}
+                classes={{ columnHeaderTitle: "!text-primary-color"}}
                 className="!bg-sec-bg [&_thead]:!bg-red-500  !text-light-color"
               ></DataGrid>
             </div>
@@ -225,15 +225,15 @@ function Packages() {
         title="Edit Package"
         classes={{
           headerClassName: { containerClassName: "!pb-2" },
-          modalWrapperClassName: "lg:!w-[90%] !w-[97%]",
+          modalWrapperClassName: "lg:!w-[90%] !w-[97%] min-h-[calc(100vh-4rem)] overflow-y-auto ",
         }}
         open={openModal}
         className={`modal-box ${openModal && "active-show"}`}
       >
-        <div>
-          <hr className="hr" />
+        <div >
+          <hr className="hr mt-8 mb-4" />
           <form
-            className=" grid lg:grid-cols-2 gap-4 grid-rows-subgrid grid-cols-1  rounded-lg"
+            className=" grid xl:grid-cols-3 md:grid-cols-2 gap-4 grid-rows-subgrid grid-cols-1  rounded-lg"
             onSubmit={handleSubmit}
           >
             {Object.keys(values).map((key) => (
@@ -274,7 +274,7 @@ function Packages() {
                 )}
               </div>
             ))}
-            <div className="row-span-3 mt-4">
+            <div className="xl:col-span-3 ">
               <PrimaryButton
                 className="!w-full"
                 type="submit"
