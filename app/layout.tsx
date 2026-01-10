@@ -14,10 +14,10 @@ export const metadata: Metadata = {
     type:"website",
     description:"Discover seamless global connectivity and exceptional customer service with Yung Global.",
     siteName: "Yung Global",
-    url:"https://yungglobal.pro",
+    url:"https://yungglobal.info",
     title:"Yung Global",
     images:[
-      {url:"https://yungglobal.pro/imgs/ogImg.png"}
+      {url:"https://yungglobal.info/imgs/ogImg.png"}
     ]
   }
 };

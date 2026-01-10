@@ -112,9 +112,9 @@ function Contact() {
                   <Text>Our Email</Text>
                   <a
                     className="text-light-color/70 hover:text-primary-color transition-all duration-500 ease-linear"
-                    href="mailTo:support@yungglobal.pro"
+                    href="mailTo:support@yungglobal.info"
                   >
-                    support@yungglobal.pro
+                    support@yungglobal.info
                   </a>
                 </div>
               </div>

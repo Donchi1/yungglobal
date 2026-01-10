@@ -128,7 +128,7 @@ function Footer() {
         <div className='border-t border-x-0 border-b-0 w-full h-2 my-6'></div>
         <div className='flex justify-center flex-col lg:flex-row gap-y-4 lg:gap-y-0 lg:justify-between items-center '>
           <Text className='!text-[18px] !text-white [&_a]:text-primary-color'>
-            {new Date().getFullYear()} @ copywrite <a href='https://yungglobal.pro' >Yung Global</a> All right Reserved
+            {new Date().getFullYear()} @ copywrite <a href='https://yungglobal.info' >Yung Global</a> All right Reserved
           </Text>
           
         </div>

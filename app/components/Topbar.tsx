@@ -12,10 +12,10 @@ function Topbar() {
             <ul className="flex justify-center flex-col lg:flex-row items-start gap-4 text-white">
               <a
                 className="inline-flex items-center gap-x-1"
-                href="mailto:support@yungglobal.pro"
+                href="mailto:support@yungglobal.info"
               >
                 <Icons.HiMail size={20} className="text-primary-color" />
-                <span className="text-[14px] text-light-color">support@yungglobal.pro</span>
+                <span className="text-[14px] text-light-color">support@yungglobal.info</span>
               </a>
 
               <a
