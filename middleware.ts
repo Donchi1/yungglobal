@@ -4,7 +4,15 @@ import { getSessionData } from './utils/createCookie'
 
 export async function middleware(request: NextRequest) {
  
-  const currentUser =  await getSessionData()
+  const raw = request.cookies.get("auth")?.value
+
+  let currentUser: {isAdmin?: boolean} | null
+
+  try{
+    currentUser = raw ? JSON.parse(raw) : null
+  }catch{
+    currentUser = null
+  }
 
 
 

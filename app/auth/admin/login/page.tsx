@@ -56,7 +56,7 @@ function Page() {
       //create user on firestore
       await signInWithEmailAndPassword(auth, email, password);
       const cookieData:string = JSON.stringify({id:auth.currentUser?.uid as string, isAdmin: true})
-      create("auth",cookieData)
+      await create("auth",cookieData)
       //TODO toast
       formik.setSubmitting(false);
       formik.resetForm();
